@@ -30,7 +30,6 @@ marketing strategies are proposed.
 - Outliers were **not removed**: in a segmentation task they may represent
   real groups of customers rather than errors.
 
-![Correlation matrix](images/matrice_correlazione.png)
 
 ## 🧹 Preprocessing
 
@@ -47,7 +46,6 @@ marketing strategies are proposed.
 The number of clusters was chosen with the **Elbow method**: the decrease
 in the sum of squared distances is sharp up to **K = 3** and then flattens.
 
-![Elbow method](images/elbow_method.png)
 
 ## 👥 Customer segments
 
@@ -57,7 +55,6 @@ in the sum of squared distances is sharp up to **K = 3** and then flattens.
 | **1 – Active shoppers** | 3,182 | High and frequent purchases, both one-off and in instalments; limited use of cash advances |
 | **2 – Low-usage customers** | 2,886 | Low balance, moderate purchases (mostly in instalments), almost no cash advances, highest rate of full payments |
 
-![Cluster comparison](images/confronto_cluster.png)
 
 ## 📣 Marketing strategies
 
